@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1794144108024,
+  "lastUpdate": 1796415163316,
   "repoUrl": "https://github.com/chgl/FhirParametersGenerator",
   "entries": {
     "Benchmark.Net Benchmark": [
@@ -3570,6 +3570,36 @@ window.BENCHMARK_DATA = {
             "value": 1959117.8322916667,
             "unit": "ns",
             "range": "± 35201.572959460646"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "fb28a257cc4a1dc036dba18eab716fae66ecc2e6",
+          "message": "chore(deps): update miracum/.github action to v1.33.0 (#173)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-04T21:11:43+01:00",
+          "tree_id": "5072843fc720d4d6ed4eb2707edc772399ce9987",
+          "url": "https://github.com/chgl/FhirParametersGenerator/commit/fb28a257cc4a1dc036dba18eab716fae66ecc2e6"
+        },
+        "date": 1796415163109,
+        "tool": "benchmarkdotnet",
+        "benches": [
+          {
+            "name": "Benchmarks.GenerateSourceCode",
+            "value": 1958817.7867647058,
+            "unit": "ns",
+            "range": "± 61662.944362062895"
           }
         ]
       }
